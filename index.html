@@ -306,10 +306,12 @@ footer a{color:var(--yel)}
         </select></label>
         <label>Project location<input id="f-loc" name="location" placeholder="City / municipality"></label>
       </div>
+      <label>Email (optional)<input id="f-email" name="email" type="email" autocomplete="email" placeholder="So we can send your quote"></label>
       <label>Tell us about your project<textarea id="f-msg" name="message" placeholder="Lot size, number of floors, target start date, budget range…"></textarea></label>
-      <button class="btn y" type="submit">Send inquiry</button>
+      <input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <button class="btn y" type="submit" id="f-send">Send inquiry</button>
       <p class="ok" id="ok" role="status"></p>
-      <p class="note">This opens your email app with your details filled in. You can also call or message us on Facebook.</p>
+      <p class="note">We reply within 1–2 business days. For urgent concerns, call 0917-507-0754.</p>
     </form>
   </div>
 </section>
@@ -370,15 +372,31 @@ footer a{color:var(--yel)}
   document.getElementById('yr').textContent=new Date().getFullYear();
 
   const form=document.getElementById('quote'),ok=document.getElementById('ok');
-  form.addEventListener('submit',e=>{
+  const send=document.getElementById('f-send');
+  const say=t=>{ok.textContent=t;ok.classList.add('show')};
+  form.addEventListener('submit',async e=>{
     e.preventDefault();
     const v=id=>document.getElementById(id).value.trim();
-    if(!v('f-name')||!v('f-phone')){ok.textContent='Please enter your name and mobile number.';ok.classList.add('show');return}
-    const body=`Name: ${v('f-name')}\nMobile: ${v('f-phone')}\nProject type: ${v('f-type')}\nLocation: ${v('f-loc')}\n\n${v('f-msg')}`;
-    const url='mailto:jeca.construction.services@gmail.com?subject='+encodeURIComponent('Quote request – '+v('f-type'))+'&body='+encodeURIComponent(body);
-    window.location.href=url;
-    ok.textContent='Your email app should open with your inquiry ready to send. If it doesn’t, email jeca.construction.services@gmail.com or call 0917-507-0754.';
-    ok.classList.add('show');
+    if(!v('f-name')||!v('f-phone')){say('Please enter your name and mobile number.');return}
+    if(v('f-email')&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('f-email'))){say('Please check your email address.');return}
+    if(v('f-honey'))return;
+    send.disabled=true;send.textContent='Sending…';
+    const data={
+      'Name':v('f-name'),'Mobile':v('f-phone'),'Email':v('f-email')||'(not given)',
+      'Project type':v('f-type'),'Location':v('f-loc')||'(not given)','Message':v('f-msg')||'(none)',
+      _subject:'New website inquiry – '+v('f-type')+' – '+v('f-name'),
+      _template:'table',_captcha:'false'
+    };
+    if(v('f-email'))data._replyto=v('f-email');
+    try{
+      const r=await fetch('https://formsubmit.co/ajax/support@jecaconstruction.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+      const j=await r.json().catch(()=>({}));
+      if(!r.ok||String(j.success)==='false')throw new Error(j.message||'failed');
+      form.reset();
+      say('Thank you! Your inquiry has been sent. We’ll get back to you within 1–2 business days.');
+    }catch(err){
+      say('Sorry, your inquiry didn’t go through. Please call 0917-507-0754 or email support@jecaconstruction.com.');
+    }finally{send.disabled=false;send.textContent='Send inquiry'}
   });
 }
 </script>
