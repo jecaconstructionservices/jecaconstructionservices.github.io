@@ -141,6 +141,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .crew{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}
 .crew figure{margin:0;text-align:center}
 .crew img{width:96px;height:96px;margin:0 auto 12px;border-radius:8px;object-fit:cover;border:2px solid var(--gold)}
+.crew .ini{width:96px;height:96px;margin:0 auto 12px;border-radius:8px;border:2px solid var(--gold);background:var(--navy);color:#fff;display:grid;place-items:center;font:700 32px/1 var(--hd);letter-spacing:.04em}
 .crew b{display:block;font-size:15px}
 .crew span{font-size:13px;color:#E7EDF5}
 .partners{margin-top:48px;border-top:1px solid rgba(255,255,255,.14);padding-top:24px}
@@ -334,7 +335,7 @@ footer a{color:#fff}
   <div class="wrap">
     <div class="label">Our team</div>
     <h2>Real people, one call away</h2>
-    <p class="lead">A management and operations core, backed by licensed architects and engineers.</p>
+    <p class="lead">Our management, engineering and site team, backed by licensed architects and engineers.</p>
     <div class="leaders">
       <div class="leader"><img src="assets/t-jerome.jpg" alt="Engr. Jerome Sabater" loading="lazy"><div><h3>Engr. Jerome P. Sabater</h3><em>Operations Head and General Manager</em><p>PRC Civil Engineer, Master Plumber and DPWH Materials Engineer I. 12 years with SMCC, a Japanese construction firm. Member of the LPU Cavite Industry Advisory Board.</p></div></div>
       <div class="leader"><img src="assets/t-carina.jpg" alt="Cari Sabater" loading="lazy"><div><h3>Cari Sabater</h3><em>Assistant Manager</em><p>13 years in customer service with US companies. Lean Six Sigma Green Belt certified. Leads HR, marketing and finance, and makes sure every client gets a clear answer and a follow-up.</p></div></div>
@@ -453,10 +454,13 @@ footer a{color:#fff}
     {img:'o-imus.jpg',loc:'Imus, Cavite',s:'ongoing'}
   ];
   const crew=[
-    ['t-isidro.jpg','Isidro Yalung','PIC – SO2'],
-    ['t-reymond.jpg','Reymond Gomez','PIC – SO2'],
-    ['t-bethoven.jpg','Bethoven Nanez','PIC – Foreman'],
-    ['t-marygrace.jpg','Mary Grace San Juan','Admin Assistant']
+    ['','Allyssa Gutierrez','Civil Engineer'],
+    ['','Christine Mae Talo','Junior Architectural Assistant'],
+    ['t-isidro.jpg','Isidro Yalung','Project In Charge – SO2'],
+    ['t-reymond.jpg','Reymond Gomez','Project In Charge – SO2'],
+    ['t-bethoven.jpg','Bethoven Nanez','Project In Charge – Foreman'],
+    ['','Rommel Santos','Project In Charge'],
+    ['t-marygrace.jpg','Mary Grace San Juan','Admin Assistant / HR / Finance']
   ];
   const pros=[['Mar De Vera Jr.','Architect'],['Dave Sunico','Architect'],['Rosenie Ganalon','Structural Engineer'],['Nelson Servida','Structural Engineer'],['Melgine Corpuz','Electrical Engineer'],['Grace Villapando','Electrical Engineer'],['Crisanto Eva','Electrical Engineer'],['Jim De Jesus','Sanitary Engineer']];
 
@@ -472,7 +476,7 @@ footer a{color:#fff}
     document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
     render(b.dataset.f);
   }));
-  document.getElementById('crew').innerHTML=crew.map(([i,n,r])=>`<figure><img src="assets/${i}" alt="${n}" loading="lazy"><b>${n}</b><span>${r}</span></figure>`).join('');
+  document.getElementById('crew').innerHTML=crew.map(([i,n,r])=>`<figure>${i?`<img src="assets/${i}" alt="${n}" loading="lazy">`:`<div class="ini" aria-hidden="true">${n.split(' ').filter(w=>w.length>1).map(w=>w[0]).slice(0,1).concat(n.split(' ').slice(-1)[0][0]).join('')}</div>`}<b>${n}</b><span>${r}</span></figure>`).join('');
   document.getElementById('pros').innerHTML=pros.map(([n,r])=>`<span>${n}<small>${r}</small></span>`).join('');
 
   const menuBtn=document.getElementById('menuBtn'),links=document.getElementById('links');
