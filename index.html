@@ -4,170 +4,194 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JE-CA Construction Services</title>
-<meta name="description" content="JE-CA Construction Services — residential and commercial construction, renovation, and permitting support in Dasmariñas, Cavite. Building where your vision leads.">
+<meta name="description" content="JE-CA Construction Services: engineer-led design and build in Cavite, Laguna, Batangas and South NCR. Every project comes with a 6-month workmanship warranty. Building Where Your Vision Leads.">
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: confident local builder — solid, straightforward, proud of finished homes
-   IDEA: a site board on a job site — the company's name on a big yellow-and-navy hoarding
-   PICTURE: their own finished house render, full-bleed, with a yellow sun disc like the profile
-   COLOUR and TYPE: brand navy #1d3a6e, brand yellow #f6b400, white; Poppins as in the profile
-   LAYOUT: full-width bands; hero, quick facts, services, projects, team, contact */
-:root{color-scheme:light;--navy:#1d3a6e;--navy2:#142a52;--yel:#f6b400;--ink:#1b2333;--mut:#5a6476;--bg:#fff;--soft:#f3f5f9;--line:#e1e5ec}
+/* JE-CA visual identity: Navy #022D60, Gold #FEAD00, Barlow / Barlow Condensed, 8pt grid, 2/4/8px corners */
+:root{color-scheme:light;--navy:#022D60;--deep:#011B3B;--gold:#FEAD00;--gray:#F5F6F8;--soft:#E7EDF5;--goldsoft:#FFF4D6;--line:#D9DEE5;--ink:#1A2433;--mut:#5B6675;--ok:#1E7A4C;--warn:#8A5A00;--bad:#B42318;
+  --hd:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--bd:Barlow,Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.6 var(--bd);overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,4vw,42px);color:var(--navy);font-weight:700}
-h3{font-size:18px;font-weight:600}
+h1,h2,h3{font-family:var(--hd);line-height:1.1;text-wrap:balance;margin:0;color:var(--navy)}
+h2{font-size:clamp(30px,4vw,40px);font-weight:700}
+h3{font-size:22px;font-weight:600}
 p{margin:0}
 .wrap{max-width:1200px;margin:0 auto}
-.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
-.lead{color:var(--mut);max-width:62ch;margin-top:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:600}
-.btn.y{background:var(--yel);color:var(--navy2)}
-.btn.y:hover{background:#ffc61f}
-.btn.o{border-color:#fff;color:#fff}
-.btn.o:hover{background:rgba(255,255,255,.12)}
-.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.band{padding:64px max(5vw,16px)}
+.label{font:600 12px/1.4 var(--bd);text-transform:uppercase;letter-spacing:.12em;color:var(--mut);margin-bottom:8px}
+.lead{color:var(--mut);max-width:64ch;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 24px;border-radius:4px;font:600 16px/1 var(--bd);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.p{background:var(--navy);color:#fff}
+.btn.p:hover{background:var(--deep)}
+.btn.a{background:var(--gold);color:var(--navy)}
+.btn.a:hover{background:#ffbb26}
+.btn.s{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn:disabled{opacity:.6;cursor:wait}
+a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 
 /* header */
 header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px max(5vw,18px);max-width:1300px;margin:0 auto}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:52px;height:52px;object-fit:contain}
-.brand b{color:var(--navy);font-size:17px;line-height:1.1}
-.brand small{display:block;font-size:11px;color:var(--mut);font-weight:500}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px max(5vw,16px);max-width:1280px;margin:0 auto}
+.brand img{height:48px;width:auto;min-width:120px}
 .links{display:flex;gap:4px;align-items:center}
-.links a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px;color:var(--navy)}
-.links a:hover{background:var(--soft)}
-.links .btn{margin-left:8px;min-height:42px;padding:0 18px}
+.links a{text-decoration:none;font-weight:600;padding:12px;border-radius:4px;color:var(--navy)}
+.links a:hover{background:var(--gray)}
+.links .btn{margin-left:8px;padding:0 16px}
 .menu{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--navy)}
-@media(max-width:860px){
+@media(max-width:880px){
   .menu{display:block}
-  .links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:8px 18px 18px;border-bottom:1px solid var(--line)}
+  .links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:8px 16px 16px;border-bottom:1px solid var(--line)}
   .links.open{display:flex}
-  .links a{padding:14px 8px}
+  .links a{padding:16px 8px}
   .links .btn{margin:8px 0 0}
 }
 
 /* hero */
-.hero{position:relative;background:var(--navy2);color:#fff;overflow:hidden}
-.hero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,42,82,.96) 0%,rgba(20,42,82,.8) 45%,rgba(20,42,82,.15) 100%)}
-.sun{position:absolute;right:-90px;top:-90px;width:clamp(220px,32vw,420px);aspect-ratio:1;border-radius:50%;background:var(--yel);z-index:1;opacity:.95}
-.hero .in{position:relative;z-index:2;padding:clamp(72px,11vw,150px) max(5vw,18px);max-width:1200px;margin:0 auto}
-.hero h1{font-size:clamp(38px,6.4vw,72px);font-weight:800;max-width:13ch}
-.hero h1 span{color:var(--yel)}
-.hero p{font-size:clamp(16px,1.6vw,19px);max-width:52ch;margin-top:18px;color:#dfe6f3}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.facts{position:relative;z-index:3;margin:-46px auto 0;max-width:1100px;padding:0 max(5vw,18px)}
-.facts .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border-radius:16px;box-shadow:0 18px 40px rgba(20,42,82,.16);overflow:hidden}
-.fact{padding:22px 20px;border-right:1px solid var(--line)}
-.fact:last-child{border-right:0}
-.fact b{display:block;font-size:clamp(22px,2.6vw,30px);color:var(--navy);line-height:1.1;white-space:nowrap}
-.fact span{font-size:14px;color:var(--mut)}
-@media(max-width:760px){.facts .row{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+.hero{position:relative;background:var(--deep);color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(2,45,96,.82)}
+.hero .in{position:relative;z-index:2;padding:clamp(64px,10vw,128px) max(5vw,16px);max-width:1200px;margin:0 auto}
+.hero .bar{width:64px;height:4px;background:var(--gold);margin-bottom:24px}
+.hero h1{color:#fff;font-size:clamp(40px,6.4vw,56px);font-weight:700;text-transform:uppercase;max-width:16ch;line-height:1.02}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:56ch;margin-top:16px;color:#fff}
+.hero .cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
+.hero .btn.s{background:transparent;color:#fff;border-color:#fff}
+.hero .btn.s:hover{background:rgba(255,255,255,.1)}
+
+.facts{background:var(--navy);color:#fff}
+.facts .row{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{padding:24px max(2vw,16px);border-left:1px solid rgba(255,255,255,.15)}
+.fact:first-child{border-left:0}
+.fact b{display:block;font:700 26px/1.1 var(--hd);color:var(--gold)}
+.fact span{font-size:14px;color:#fff}
+@media(max-width:760px){.facts .row{grid-template-columns:repeat(2,minmax(0,1fr))}.fact:nth-child(3){border-left:0}.fact:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.15)}}
+
+/* warranty */
+.warranty{background:var(--goldsoft)}
+.warranty .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center}
+.shield{width:72px;height:72px;border-radius:4px;background:var(--navy);display:grid;place-items:center}
+.shield svg{width:40px;height:40px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter}
+.warranty h2{font-size:clamp(28px,3.4vw,36px)}
+.warranty p{margin-top:8px;max-width:62ch}
+@media(max-width:820px){.warranty .wrap{grid-template-columns:minmax(0,1fr)}}
 
 /* about */
-.about{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.about .pic{position:relative}
-.about .pic img{border-radius:18px;width:100%;aspect-ratio:16/10;object-fit:cover}
-.about .pic figcaption{position:absolute;left:16px;bottom:16px;background:var(--yel);color:var(--navy2);font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px}
-.about p+p{margin-top:14px}
-.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.creds span{background:var(--soft);color:var(--navy);font-size:14px;font-weight:500;padding:7px 14px;border-radius:999px}
-.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(36px,5vw,56px)}
-.mv div{background:var(--navy);color:#fff;border-radius:16px;padding:26px}
-.mv h3{color:var(--yel);margin-bottom:8px}
-.mv p{color:#dfe6f3;font-size:15px}
-@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}.mv{grid-template-columns:minmax(0,1fr)}}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.about figure{margin:0;position:relative}
+.about figure img{border-radius:8px;width:100%;aspect-ratio:16/10;object-fit:cover}
+.about figcaption{position:absolute;left:16px;bottom:16px;background:var(--navy);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:2px}
+.about .lead+.lead{margin-top:16px}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.creds span{background:var(--soft);color:var(--navy);font-size:14px;font-weight:600;padding:6px 12px;border-radius:2px}
+.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:48px}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:4px;padding:24px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
+@media(max-width:860px){.about,.mv{grid-template-columns:minmax(0,1fr)}.values{grid-template-columns:minmax(0,1fr)}}
 
 /* services */
-.svc-band{background:var(--soft)}
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
-.card{background:#fff;border-radius:16px;padding:26px 22px;border:1px solid var(--line)}
-.ic{width:52px;height:52px;border-radius:14px;background:var(--yel);display:grid;place-items:center;margin-bottom:16px}
-.ic svg{width:28px;height:28px;stroke:var(--navy2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.card h3{color:var(--navy);margin-bottom:8px}
-.card p{font-size:15px;color:var(--mut)}
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
-.why div{display:flex;gap:14px;align-items:flex-start;background:var(--navy);color:#fff;border-radius:16px;padding:20px}
-.why b{display:block;color:var(--yel)}
-.why span{font-size:14px;color:#dfe6f3}
-.why i{flex:none;width:36px;height:36px;border-radius:50%;background:rgba(246,180,0,.18);display:grid;place-items:center;font-style:normal;color:var(--yel);font-weight:700}
-@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.why{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.svc{grid-template-columns:minmax(0,1fr)}}
+.alt{background:var(--gray)}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
+.ic{width:48px;height:48px;border-radius:4px;background:var(--soft);display:grid;place-items:center;margin-bottom:16px}
+.ic svg{width:26px;height:26px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter}
+.tag{display:inline-block;background:var(--navy);color:#fff;font:600 12px/1 var(--bd);text-transform:uppercase;letter-spacing:.08em;padding:4px 8px;border-radius:2px;margin-bottom:8px}
+.incl{margin-top:32px;background:var(--navy);color:#fff;border-radius:4px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;align-items:start}
+.incl h3{color:#fff}
+.incl ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}
+.incl li{padding-left:24px;position:relative}
+.incl li::before{content:"";position:absolute;left:0;top:8px;width:12px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.incl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.svc,.incl ul{grid-template-columns:minmax(0,1fr)}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
+.why .num{font:700 40px/1 var(--hd);color:var(--gold);margin-bottom:8px;background:var(--navy);width:56px;height:56px;display:grid;place-items:center;border-radius:4px}
+@media(max-width:860px){.why{grid-template-columns:minmax(0,1fr)}}
 
 /* projects */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.tabs button{min-height:44px;padding:0 20px;border-radius:999px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:inherit;font-weight:600;cursor:pointer}
+.tabs button{min-height:44px;padding:0 20px;border-radius:4px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:600 16px/1 var(--bd);cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--navy);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
-.proj{position:relative;border-radius:14px;overflow:hidden;background:var(--soft);aspect-ratio:4/3}
+.proj{position:relative;border-radius:8px;overflow:hidden;background:var(--gray);aspect-ratio:4/3;margin:0}
 .proj img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.proj:hover img{transform:scale(1.05)}
-.proj figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 14px;background:linear-gradient(transparent,rgba(20,42,82,.92));color:#fff;font-weight:600}
-.proj figcaption small{display:block;font-weight:500;color:var(--yel);font-size:13px}
-.proj .tag{position:absolute;top:12px;left:12px;background:var(--yel);color:var(--navy2);font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
+.proj:hover img{transform:scale(1.04)}
+.proj figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px 16px;background:rgba(2,45,96,.9);color:#fff;font-weight:600}
+.proj figcaption small{display:block;font-weight:400;font-size:13px}
+.proj .st{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--navy);font:600 12px/1 var(--bd);text-transform:uppercase;letter-spacing:.06em;padding:6px 8px;border-radius:2px}
 @media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}}
 
 /* team */
-.team-band{background:var(--navy);color:#fff}
-.team-band h2{color:#fff}
-.team-band .lead{color:#c9d4e8}
-.leaders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
-.leader{display:flex;gap:20px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:22px}
-.leader img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:4px solid var(--yel);flex:none}
-.leader h3{color:#fff}
-.leader em{display:block;font-style:normal;color:var(--yel);font-weight:600;font-size:14px;margin:2px 0 8px}
-.leader p{font-size:14px;color:#c9d4e8}
-.crew{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:22px}
+.team{background:var(--deep);color:#fff}
+.team h2,.team h3{color:#fff}
+.team .lead,.team .label{color:#E7EDF5}
+.leaders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:32px}
+.leader{display:flex;gap:24px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-top:4px solid var(--gold);border-radius:4px;padding:24px}
+.leader img{width:112px;height:112px;border-radius:8px;object-fit:cover;flex:none}
+.leader em{display:block;font-style:normal;color:var(--gold);font-weight:600;font-size:14px;margin:4px 0 8px}
+.leader p{font-size:14px;color:#E7EDF5}
+.crew{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:32px}
 .crew figure{margin:0;text-align:center}
-.crew img{width:96px;height:96px;margin:0 auto 10px;border-radius:50%;object-fit:cover;border:3px solid var(--yel)}
-.crew b{display:block;font-size:15px;font-weight:600}
-.crew span{font-size:13px;color:#c9d4e8}
-.partners{margin-top:36px;border-top:1px solid rgba(255,255,255,.14);padding-top:26px}
-.partners h3{color:var(--yel);margin-bottom:14px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips span{background:rgba(255,255,255,.08);border-radius:999px;padding:8px 16px;font-size:14px}
-.chips span small{color:#c9d4e8;font-size:13px;margin-left:6px}
-@media(max-width:860px){.leaders{grid-template-columns:minmax(0,1fr)}.crew{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:480px){.leader{flex-direction:column;text-align:center}.crew{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.crew img{width:96px;height:96px;margin:0 auto 12px;border-radius:8px;object-fit:cover;border:2px solid var(--gold)}
+.crew b{display:block;font-size:15px}
+.crew span{font-size:13px;color:#E7EDF5}
+.partners{margin-top:48px;border-top:1px solid rgba(255,255,255,.14);padding-top:24px}
+.partners h3{margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:rgba(255,255,255,.08);border-radius:2px;padding:8px 12px;font-size:14px}
+.chips small{color:#E7EDF5;margin-left:6px}
+@media(max-width:860px){.leaders{grid-template-columns:minmax(0,1fr)}.crew{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.leader{flex-direction:column;text-align:center}}
 
 /* contact */
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,60px)}
-.info{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
-.info li{display:flex;gap:14px;align-items:flex-start}
-.info .ic{width:44px;height:44px;margin:0;border-radius:50%;flex:none}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px}
+.info{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px}
+.info li{display:flex;gap:16px;align-items:flex-start}
+.info .ic{width:44px;height:44px;margin:0;flex:none}
 .info .ic svg{width:22px;height:22px}
 .info b{display:block;color:var(--navy);font-size:14px}
-.info a,.info p{text-decoration:none;overflow-wrap:anywhere}
+.info a{text-decoration:none;overflow-wrap:anywhere}
 .info a:hover{text-decoration:underline}
-form{background:var(--soft);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
-form h3{color:var(--navy);font-size:22px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-label{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--navy)}
-input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cdd4df;border-radius:10px;background:#fff;color:var(--ink);width:100%}
-textarea{min-height:110px;resize:vertical}
+.fee{margin-top:24px;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.fee table{width:100%;border-collapse:collapse;font-size:15px}
+.fee th{background:var(--soft);color:var(--navy);text-align:left;padding:8px 12px;font-weight:600}
+.fee td{padding:8px 12px;border-top:1px solid var(--line)}
+.fee td:last-child,.fee th:last-child{text-align:right;white-space:nowrap}
+.fee p{padding:12px;font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+form{background:var(--gray);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:4px;padding:clamp(16px,3vw,32px);display:grid;gap:16px}
+form h3{font-size:30px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--navy)}
+label i{color:var(--bad);font-style:normal}
+input,select,textarea{font:400 16px/1.4 var(--bd);padding:10px 12px;min-height:44px;border:1px solid #b9c2ce;border-radius:2px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:104px;resize:vertical}
+input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--bad)}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400;color:var(--ink);font-size:14px}
+.check input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none;accent-color:var(--navy)}
+.msg{display:none;padding:12px 16px;border-radius:4px;font-size:15px}
+.msg.show{display:block}
+.msg.good{background:#E6F2EC;color:var(--ok);border-left:4px solid var(--ok)}
+.msg.bad{background:#FBEAE8;color:var(--bad);border-left:4px solid var(--bad)}
 .note{font-size:13px;color:var(--mut)}
-.ok{display:none;background:#fff;border-left:4px solid var(--yel);padding:12px 14px;border-radius:8px;font-size:14px}
-.ok.show{display:block}
-@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media(max-width:860px){.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
 
-footer{background:var(--navy2);color:#c9d4e8;padding:32px max(5vw,18px);font-size:14px}
+footer{background:var(--deep);color:#E7EDF5;padding:32px max(5vw,16px);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
-footer b{color:#fff}
-footer a{color:var(--yel)}
-.float{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 10px 24px rgba(0,0,0,.25)}
-@media(min-width:861px){.float{display:none}}
+footer b{color:#fff;font-family:var(--hd);font-size:20px}
+footer a{color:#fff}
+.float{position:fixed;right:16px;bottom:16px;z-index:30;box-shadow:0 8px 24px rgba(1,27,59,.3)}
+@media(min-width:881px){.float{display:none}}
+@media(max-width:600px){.band{padding:48px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.proj img{transition:none}}
 </style>
 </head>
@@ -175,87 +199,127 @@ footer a{color:var(--yel)}
 
 <header>
   <nav class="nav" aria-label="Main">
-    <a class="brand" href="#top"><img src="assets/logo.png" alt="JE-CA logo"><span><b>JE-CA</b><small>Construction Services</small></span></a>
+    <a class="brand" href="#top"><img src="assets/logo-h.png" alt="JE-CA Construction Services"></a>
     <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="links">
-      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <div class="links" id="links">
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#projects">Projects</a>
       <a href="#team">Team</a>
-      <a class="btn y" href="#contact">Get a quote</a>
+      <a class="btn p" href="#contact">Book a Consultation</a>
     </div>
   </nav>
 </header>
 
 <main id="top">
 <section class="hero">
-  <img class="bgimg" src="assets/hero.jpg" alt="">
-  <div class="sun" aria-hidden="true"></div>
+  <img src="assets/sample-house.jpg" alt="">
   <div class="in">
-    <h1>Building where your <span>vision</span> leads</h1>
-    <p>Residential and commercial construction, renovation, and permitting support from Dasmariñas, Cavite — built with purpose, quality, and long-term value.</p>
+    <div class="bar"></div>
+    <h1>Building Where Your Vision Leads.</h1>
+    <p>Engineer-led design and build for families and businesses in Cavite, Laguna, Batangas and nearby NCR. Your vision leads the design; our licensed engineer makes sure it's built right.</p>
     <div class="cta">
-      <a class="btn y" href="#contact">Request a free quote</a>
-      <a class="btn o" href="#projects">See our projects</a>
+      <a class="btn a" href="#contact">Book a Consultation</a>
+      <a class="btn s" href="#projects">See Our Projects</a>
     </div>
   </div>
 </section>
 
-<div class="facts">
+<section class="facts" aria-label="Highlights">
   <div class="row">
-    <div class="fact"><b>Since 2022</b><span>Operating since March 2022</span></div>
-    <div class="fact"><b>150–180 days</b><span>Typical house build cycle</span></div>
-    <div class="fact"><b>12 years</b><span>Engineering experience at the helm</span></div>
-    <div class="fact"><b>Cavite &amp; NCR</b><span>Where we've built</span></div>
+    <div class="fact"><b>Licensed engineer</b><span>Leads every project</span></div>
+    <div class="fact"><b>6-month warranty</b><span>On workmanship, from turnover</span></div>
+    <div class="fact"><b>30 / 30 / 30 / 10</b><span>Each payment matches finished work</span></div>
+    <div class="fact"><b>4.83 / 5</b><span>Client rating · 12 of 12 would recommend</span></div>
   </div>
-</div>
+</section>
+
+<section class="band warranty">
+  <div class="wrap">
+    <div class="shield" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+    <div>
+      <div class="label">6-month workmanship warranty</div>
+      <h2>Hindi kami nawawala pagkatapos ng turnover.</h2>
+      <p>Every JE-CA project comes with a 6-month workmanship warranty. If something we built goes wrong within 6 months of turnover, we come back and fix it, as written in your quotation and contract.</p>
+    </div>
+    <a class="btn p" href="#contact">Book a Consultation</a>
+  </div>
+</section>
 
 <section class="band" id="about">
   <div class="wrap">
     <div class="about">
-      <figure class="pic" style="margin:0">
-        <img src="assets/sample-house.jpg" alt="Completed modern 3-bedroom house built by JE-CA" loading="lazy">
-        <figcaption>Delivered in 150 days</figcaption>
+      <figure>
+        <img src="assets/hero.jpg" alt="Modern two-storey homes by JE-CA Construction Services" loading="lazy">
+        <figcaption>Typical house build: 150–180 days</figcaption>
       </figure>
       <div>
-        <h2>Who we are</h2>
-        <p class="lead">JE-CA Construction Services was founded in March 2022 in Dasmariñas, Cavite. We deliver residential builds, commercial projects, renovations, and professional construction services guided by one promise: we build where your vision leads.</p>
-        <p class="lead">We're led by Engr. Jerome P. Sabater — a licensed Civil Engineer, Master Plumber, and DPWH-accredited Materials Engineer I. Technical expertise, efficient workflows, and strategic execution let us shorten timelines and build homes that last.</p>
+        <div class="label">About JE-CA</div>
+        <h2>Built on two careers and one promise</h2>
+        <p class="lead">Engr. Jerome Sabater spent 12 years as a civil engineer with SMCC, a Japanese construction firm, where safety, precision and clean turnover are non-negotiable. Cari Sabater spent 13 years in customer service with US companies, where every customer gets a fast reply, a clear answer and a follow-up without asking.</p>
+        <p class="lead">Back home, they kept hearing the same story: families who saved for years, paid a contractor, and were left with unfinished work or unanswered calls. JE-CA was founded in March 2022 in Dasmariñas, Cavite, to change that, so homeowners can trust a contractor again.</p>
         <div class="creds">
-          <span>PRC Civil Engineer</span><span>DPWH Materials Engineer I</span><span>Master Plumber</span><span>Safety officers on staff</span><span>DTI-registered</span>
+          <span>PCAB licensed</span><span>DTI and BIR registered</span><span>PRC Civil Engineer</span><span>Master Plumber</span><span>DPWH Materials Engineer I</span><span>LPU Cavite Industry Advisory Board</span>
         </div>
       </div>
     </div>
     <div class="mv">
-      <div><h3>Our mission</h3><p>To bring every client's vision to life through proven construction expertise, efficient workflows, and seamless project delivery — creating spaces that are built to last and built with purpose.</p></div>
-      <div><h3>Our vision</h3><p>To be the construction partner trusted to shape meaningful developments — building environments that support growth, strengthen communities, and reflect the vision and purpose of those we serve.</p></div>
+      <div class="card"><h3>Our vision</h3><p>To honor God as the most trusted engineer-led builder, from family homes to high-rise buildings, where every Filipino builds with confidence, never with fear.</p></div>
+      <div class="card"><h3>Our mission</h3><p>We build every home as if it were our own: properly planned, built with quality materials, safe on site and clean at turnover. Honest from start to finish, with assurance every step of the way.</p></div>
+    </div>
+    <div class="values">
+      <div class="card"><h3>God-fearing</h3><p>We work as if God is watching, because He is. Prayer before work, honesty when no one checks.</p></div>
+      <div class="card"><h3>Integrity</h3><p>We tell the truth on cost, time and quality: clear proposals, written exclusions, no hidden charges.</p></div>
+      <div class="card"><h3>Commitment</h3><p>We finish what we start, even when it's hard. No back jobs, and we're one call away.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band svc-band" id="services">
+<section class="band alt" id="services">
   <div class="wrap">
-    <h2>What we build</h2>
-    <p class="lead">From a new family home to a commercial building — and the permits that get it started.</p>
+    <div class="label">Our services</div>
+    <h2>Your home or business, built right</h2>
+    <p class="lead">From a kitchen makeover to a new family home or a commercial building. Pick a finish level that fits your budget: Bare, Standard, Semi-Elegant or Elegant.</p>
     <div class="svc">
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><h3>Residential construction</h3><p>Homes with predictable timelines, disciplined workflows, and quality that lasts — ready for turnover as promised.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 21V5l8-2v18"/><path d="M12 9h8v12"/><path d="M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/><path d="M2 21h20"/></svg></div><h3>Commercial construction</h3><p>From site development to full structural delivery, so businesses and institutions can open and serve sooner.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Renovation &amp; remodeling</h3><p>We transform existing spaces into modern, functional ones — guided by your vision, done with precision and care.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 13l2 2 4-4"/></svg></div><h3>Permitting &amp; plan signing</h3><p>End-to-end support for technical and regulatory steps, for smooth approvals and faster project starts.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><span class="tag">Homes</span><h3>Renovation and remodeling</h3><p>Kitchen, bath, room, roof, repaint, extension or a full makeover.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><span class="tag">Homes</span><h3>Design and build</h3><p>One team for your new home, from plans and permits to turnover.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 21V5l8-2v18"/><path d="M12 9h8v12"/><path d="M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/><path d="M2 21h20"/></svg></div><span class="tag">Business</span><h3>Residential and commercial construction</h3><p>New buildings for families, schools, offices and shops.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V8h14v13"/><path d="M5 12h14M9 8v13M15 8v13"/><path d="M8 4h8v4H8z"/></svg></div><span class="tag">Business</span><h3>Fit-out and structural works</h3><p>Office and store fit-outs, structural repair and strengthening.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 21h20"/><path d="M3 21V10l6 4V10l6 4V6h6v15"/></svg></div><span class="tag">Business</span><h3>Industrial building improvements</h3><p>Plant and warehouse upgrades that keep operations running.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M9 13l2 2 4-4"/></svg></div><span class="tag">Advice</span><h3>Consultation and project management</h3><p>Site visit, engineer consultation and quotation, or we manage the project on your behalf.</p></div>
     </div>
-    <div class="why">
-      <div><i>₱</i><p><b>Value engineering</b><span>Affordable choices without cutting corners.</span></p></div>
-      <div><i>✓</i><p><b>Safety &amp; QA/QC</b><span>Safety officers on staff and quality checks at every stage.</span></p></div>
-      <div><i>↺</i><p><b>Post-handover support</b><span>We stay with you after turnover.</span></p></div>
+    <div class="incl">
+      <h3>Included in every project</h3>
+      <ul>
+        <li>Licensed civil engineer in charge</li>
+        <li>Itemized quotation, no hidden costs</li>
+        <li>30 / 30 / 30 / 10 payment terms</li>
+        <li>PPE, daily toolbox meetings, prayer before work</li>
+        <li>Clean turnover</li>
+        <li>6-month workmanship warranty</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section class="band" id="projects">
+<section class="band">
   <div class="wrap">
-    <h2>Our projects</h2>
+    <div class="label">Why JE-CA</div>
+    <h2>Engineer-led. Walang lokohan.</h2>
+    <div class="why">
+      <div class="card"><div class="num">1</div><h3>Japanese-trained build discipline</h3><p>Safe site, correct structure, clean turnover, from 12 years at a Japanese construction firm.</p></div>
+      <div class="card"><div class="num">2</div><h3>US-trained customer service</h3><p>Fast, clear answers and progress updates without you having to chase us.</p></div>
+      <div class="card"><div class="num">3</div><h3>Honest, faith-led process</h3><p>Signed proposal with written exclusions, payments that follow progress, and a 6-month workmanship warranty.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="projects">
+  <div class="wrap">
+    <div class="label">Our projects</div>
+    <h2>Real builds across Cavite and Metro Manila</h2>
     <p class="lead">Build and renovation works for residential and commercial buildings, plus civil works like warehouses and septic systems.</p>
     <div class="tabs" role="tablist" aria-label="Project status">
       <button role="tab" aria-selected="true" data-f="all" id="t-all">All</button>
@@ -266,13 +330,14 @@ footer a{color:var(--yel)}
   </div>
 </section>
 
-<section class="band team-band" id="team">
+<section class="band team" id="team">
   <div class="wrap">
-    <h2>Our team</h2>
-    <p class="lead">A management and operations core backed by licensed architects and engineers.</p>
+    <div class="label">Our team</div>
+    <h2>Real people, one call away</h2>
+    <p class="lead">A management and operations core, backed by licensed architects and engineers.</p>
     <div class="leaders">
-      <div class="leader"><img src="assets/t-jerome.jpg" alt="Engr. Jerome Sabater" loading="lazy"><div><h3>Engr. Jerome Sabater</h3><em>General Manager</em><p>PRC Civil Engineer, Master Plumber, DPWH ME-1. 12 years in the industry, with quality and process discipline trained at a Japanese general construction firm.</p></div></div>
-      <div class="leader"><img src="assets/t-carina.jpg" alt="Carina Sabater" loading="lazy"><div><h3>Carina Sabater</h3><em>Assistant Manager</em><p>Lean Six Sigma Green Belt certified. Leads business optimization and delivery workflows, and aligns marketing and sales with on-site execution.</p></div></div>
+      <div class="leader"><img src="assets/t-jerome.jpg" alt="Engr. Jerome Sabater" loading="lazy"><div><h3>Engr. Jerome P. Sabater</h3><em>Operations Head and General Manager</em><p>PRC Civil Engineer, Master Plumber and DPWH Materials Engineer I. 12 years with SMCC, a Japanese construction firm. Member of the LPU Cavite Industry Advisory Board.</p></div></div>
+      <div class="leader"><img src="assets/t-carina.jpg" alt="Cari Sabater" loading="lazy"><div><h3>Cari Sabater</h3><em>Assistant Manager</em><p>13 years in customer service with US companies. Lean Six Sigma Green Belt certified. Leads HR, marketing and finance, and makes sure every client gets a clear answer and a follow-up.</p></div></div>
     </div>
     <div class="crew" id="crew"></div>
     <div class="partners">
@@ -285,33 +350,76 @@ footer a{color:var(--yel)}
 <section class="band" id="contact">
   <div class="wrap contact">
     <div>
-      <h2>Let's build your project</h2>
-      <p class="lead">We welcome inquiries for new projects and collaborations. Tell us what you have in mind and we'll get back to you.</p>
+      <div class="label">Book a consultation</div>
+      <h2>Let's talk about your project</h2>
+      <p class="lead">Tell us about your plans. We'll reply within the same working day to schedule a site visit with our licensed engineer.</p>
       <ul class="info">
         <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><b>Phone</b><a href="tel:+639932349910">0993-234-9910</a></div></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><b>Email</b><a href="mailto:support@jecaconstruction.com">support@jecaconstruction.com</a></div></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8a0 0 0 0 1 0 0z"/></svg></span><div><b>Facebook</b><a href="https://facebook.com/jecaconstructionservices" target="_blank" rel="noopener">facebook.com/jecaconstructionservices</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></svg></span><div><b>Email</b><a href="mailto:support@jecaconstruction.com">support@jecaconstruction.com</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Office hours</b>Monday to Saturday, 8:00 AM to 5:00 PM</div></li>
         <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>Office</b><a href="https://www.google.com/maps/search/?api=1&query=Tierra+Vista+Ayana+Langkaan+1+Dasmarinas+Cavite" target="_blank" rel="noopener">Ph2 Blk4 Lot123 Tierra Vista Ayana, Langkaan 1, Dasmariñas, Cavite</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></span><div><b>Facebook</b><a href="https://facebook.com/jecaconstructionservices" target="_blank" rel="noopener">facebook.com/jecaconstructionservices</a></div></li>
       </ul>
+      <div class="fee">
+        <table>
+          <thead><tr><th>Consultation fee by location</th><th>VAT excl.</th></tr></thead>
+          <tbody>
+            <tr><td>Dasmariñas, Cavite</td><td>₱1,500</td></tr>
+            <tr><td>Other Cavite</td><td>₱2,000</td></tr>
+            <tr><td>Laguna or Batangas</td><td>₱3,000</td></tr>
+            <tr><td>Outside these areas</td><td>₱5,000</td></tr>
+          </tbody>
+        </table>
+        <p>Includes the site visit, consultation with our licensed engineer, and a detailed quotation we'll adjust with you until it fits your needs and budget. Payable during the visit by QR, bank transfer or cash. Non-refundable.</p>
+      </div>
     </div>
+
     <form id="quote" novalidate>
-      <h3>Request a quote</h3>
+      <h3>Book a consultation</h3>
+      <p class="note">All fields are required.</p>
       <div class="two">
-        <label>Full name<input id="f-name" name="name" required autocomplete="name"></label>
-        <label>Mobile number<input id="f-phone" name="phone" type="tel" required autocomplete="tel" placeholder="09XX-XXX-XXXX"></label>
+        <label><span>Full name <i aria-hidden="true">*</i></span><input id="f-name" name="name" required autocomplete="name"></label>
+        <label><span>Mobile number <i aria-hidden="true">*</i></span><input id="f-phone" name="phone" type="tel" required autocomplete="tel" placeholder="09XX-XXX-XXXX" inputmode="tel"></label>
       </div>
       <div class="two">
-        <label>Project type<select id="f-type" name="type">
-          <option>New house</option><option>Commercial building</option><option>Renovation / remodeling</option><option>Permitting &amp; plan signing</option><option>Other</option>
+        <label><span>Email address <i aria-hidden="true">*</i></span><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="name@example.com"></label>
+        <label><span>Project location <i aria-hidden="true">*</i></span><input id="f-loc" name="location" required placeholder="City / municipality"></label>
+      </div>
+      <div class="two">
+        <label><span>Project type <i aria-hidden="true">*</i></span><select id="f-type" name="type" required>
+          <option value="">Select one</option>
+          <option>Renovation and remodeling</option>
+          <option>New home (design and build)</option>
+          <option>Commercial construction</option>
+          <option>Fit-out and structural works</option>
+          <option>Industrial building improvements</option>
+          <option>Consultation and project management</option>
         </select></label>
-        <label>Project location<input id="f-loc" name="location" placeholder="City / municipality"></label>
+        <label><span>Floor / lot area (sqm) <i aria-hidden="true">*</i></span><input id="f-area" name="area" type="number" min="1" step="any" required inputmode="decimal" placeholder="e.g. 80"></label>
       </div>
-      <label>Email (optional)<input id="f-email" name="email" type="email" autocomplete="email" placeholder="So we can send your quote"></label>
-      <label>Tell us about your project<textarea id="f-msg" name="message" placeholder="Lot size, number of floors, target start date, budget range…"></textarea></label>
-      <input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-      <button class="btn y" type="submit" id="f-send">Send inquiry</button>
-      <p class="ok" id="ok" role="status"></p>
-      <p class="note">We reply within 1–2 business days. For urgent concerns, call 0993-234-9910.</p>
+      <div class="two">
+        <label><span>Target start <i aria-hidden="true">*</i></span><select id="f-start" name="start" required>
+          <option value="">Select one</option>
+          <option>Within 1 month</option>
+          <option>1–3 months</option>
+          <option>3–6 months</option>
+          <option>More than 6 months</option>
+        </select></label>
+        <label><span>Budget range <i aria-hidden="true">*</i></span><select id="f-budget" name="budget" required>
+          <option value="">Select one</option>
+          <option>Below ₱500K</option>
+          <option>₱500K–₱1M</option>
+          <option>₱1M–₱3M</option>
+          <option>₱3M–₱5M</option>
+          <option>Above ₱5M</option>
+        </select></label>
+      </div>
+      <label><span>Project details <i aria-hidden="true">*</i></span><textarea id="f-msg" name="message" required placeholder="What do you want built or renovated?"></textarea></label>
+      <label class="check"><input type="checkbox" id="f-fee" required><span>I understand the consultation and site visit is paid (₱1,500–₱5,000 depending on location), payable during the visit, and non-refundable. <i aria-hidden="true">*</i></span></label>
+      <label class="check"><input type="checkbox" id="f-privacy" required><span>I agree that JE-CA may use my details to respond to my inquiry. <i aria-hidden="true">*</i></span></label>
+      <input type="text" id="f-honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn p" type="submit" id="f-send">Book a Consultation</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
@@ -319,15 +427,18 @@ footer a{color:var(--yel)}
 
 <footer>
   <div class="wrap">
-    <p><b>JE-CA Construction Services</b> · Dasmariñas, Cavite · Building where your vision leads</p>
-    <p>© <span id="yr">2026</span> JE-CA Construction Services · <a href="https://facebook.com/jecaconstructionservices" target="_blank" rel="noopener">Facebook</a></p>
+    <p><b>JE-CA Construction Services</b><br>Building Where Your Vision Leads.</p>
+    <p>Dasmariñas, Cavite · <a href="tel:+639932349910">0993-234-9910</a> · <a href="mailto:support@jecaconstruction.com">support@jecaconstruction.com</a><br>© <span id="yr">2026</span> JE-CA Construction Services · <a href="https://facebook.com/jecaconstructionservices" target="_blank" rel="noopener">Facebook</a></p>
   </div>
 </footer>
 
-<a class="btn y float" href="#contact">Get a quote</a>
+<a class="btn p float" href="#contact">Book a Consultation</a>
 
 <script>
 {
+  // Client auto-reply via EmailJS (sent from support@). Filled in once the EmailJS account is set up.
+  const EMAILJS={service:'',template:'',publicKey:''};
+
   const projects=[
     {img:'p-general-trias.jpg',loc:'General Trias, Cavite',s:'done'},
     {img:'p-dasmarinas.jpg',loc:'Dasmariñas, Cavite',s:'done'},
@@ -351,9 +462,9 @@ footer a{color:var(--yel)}
 
   const grid=document.getElementById('grid');
   const render=f=>{
-    grid.innerHTML=projects.filter(p=>f==='all'||p.s===f).map(p=>`<figure class="proj" style="margin:0">
+    grid.innerHTML=projects.filter(p=>f==='all'||p.s===f).map(p=>`<figure class="proj">
       <img src="assets/${p.img}" alt="JE-CA project in ${p.loc}" loading="lazy">
-      ${p.s==='ongoing'?'<span class="tag">Ongoing</span>':''}
+      ${p.s==='ongoing'?'<span class="st">Ongoing</span>':''}
       <figcaption>${p.loc}<small>${p.s==='ongoing'?'Ongoing':'Completed'}</small></figcaption></figure>`).join('');
   };
   render('all');
@@ -361,42 +472,49 @@ footer a{color:var(--yel)}
     document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
     render(b.dataset.f);
   }));
-
   document.getElementById('crew').innerHTML=crew.map(([i,n,r])=>`<figure><img src="assets/${i}" alt="${n}" loading="lazy"><b>${n}</b><span>${r}</span></figure>`).join('');
   document.getElementById('pros').innerHTML=pros.map(([n,r])=>`<span>${n}<small>${r}</small></span>`).join('');
 
   const menuBtn=document.getElementById('menuBtn'),links=document.getElementById('links');
   menuBtn.addEventListener('click',()=>{const o=links.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o)});
   links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menuBtn.setAttribute('aria-expanded',false)}));
-
   document.getElementById('yr').textContent=new Date().getFullYear();
 
-  const form=document.getElementById('quote'),ok=document.getElementById('ok');
-  const send=document.getElementById('f-send');
-  const say=t=>{ok.textContent=t;ok.classList.add('show')};
+  const form=document.getElementById('quote'),msg=document.getElementById('msg'),send=document.getElementById('f-send');
+  const say=(t,ok)=>{msg.textContent=t;msg.className='msg show '+(ok?'good':'bad')};
+  const $=id=>document.getElementById(id);
+  const val=id=>$(id).value.trim();
+  const fields=['f-name','f-phone','f-email','f-loc','f-type','f-area','f-start','f-budget','f-msg'];
+  form.addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid'))e.target.removeAttribute('aria-invalid')});
+
   form.addEventListener('submit',async e=>{
     e.preventDefault();
-    const v=id=>document.getElementById(id).value.trim();
-    if(!v('f-name')||!v('f-phone')){say('Please enter your name and mobile number.');return}
-    if(v('f-email')&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('f-email'))){say('Please check your email address.');return}
-    if(v('f-honey'))return;
+    let first=null;
+    fields.forEach(id=>{const el=$(id);const bad=!val(id)||(id==='f-email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val(id)))||(id==='f-phone'&&val(id).replace(/\D/g,'').length<10)||(id==='f-area'&&!(Number(val(id))>0));
+      if(bad){el.setAttribute('aria-invalid','true');first=first||el}});
+    if(first){say('Please complete all fields. Check the ones marked in red.',false);first.focus();return}
+    if(!$('f-fee').checked||!$('f-privacy').checked){say('Please tick both boxes to continue.',false);return}
+    if(val('f-honey'))return;
+
     send.disabled=true;send.textContent='Sending…';
-    const data={
-      'Name':v('f-name'),'Mobile':v('f-phone'),'Email':v('f-email')||'(not given)',
-      'Project type':v('f-type'),'Location':v('f-loc')||'(not given)','Message':v('f-msg')||'(none)',
-      _subject:'New website inquiry – '+v('f-type')+' – '+v('f-name'),
-      _template:'table',_captcha:'false'
-    };
-    if(v('f-email'))data._replyto=v('f-email');
+    const d={name:val('f-name'),phone:val('f-phone'),email:val('f-email'),location:val('f-loc'),type:val('f-type'),area:val('f-area')+' sqm',start:val('f-start'),budget:val('f-budget'),message:val('f-msg')};
     try{
-      const r=await fetch('https://formsubmit.co/ajax/support@jecaconstruction.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+      const r=await fetch('https://formsubmit.co/ajax/support@jecaconstruction.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+        body:JSON.stringify({'Name':d.name,'Mobile':d.phone,'Email':d.email,'Location':d.location,'Project type':d.type,'Floor / lot area':d.area,'Target start':d.start,'Budget range':d.budget,'Project details':d.message,'Fee agreed':'Yes','Privacy consent':'Yes',
+          _subject:'New consultation request – '+d.type+' – '+d.name,_replyto:d.email,_template:'table',_captcha:'false'})});
       const j=await r.json().catch(()=>({}));
-      if(!r.ok||String(j.success)==='false')throw new Error(j.message||'failed');
+      if(!r.ok||String(j.success)==='false')throw new Error('send failed');
+      const auto=!!(EMAILJS.service&&EMAILJS.template&&EMAILJS.publicKey);
+      if(auto){
+        fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({service_id:EMAILJS.service,template_id:EMAILJS.template,user_id:EMAILJS.publicKey,
+            template_params:{to_email:d.email,client_name:d.name.split(' ')[0],full_name:d.name,project_type:d.type,location:d.location}})}).catch(()=>{});
+      }
       form.reset();
-      say('Thank you! Your inquiry has been sent. We’ll get back to you within 1–2 business days.');
+      say('Thank you, '+d.name.split(' ')[0]+'! We received your request and will contact you within the same working day.'+(auto?' A confirmation has been sent to '+d.email+'.':''),true);
     }catch(err){
-      say('Sorry, your inquiry didn’t go through. Please call 0993-234-9910 or email support@jecaconstruction.com.');
-    }finally{send.disabled=false;send.textContent='Send inquiry'}
+      say('Sorry, your request didn’t go through. Please call 0993-234-9910 or email support@jecaconstruction.com.',false);
+    }finally{send.disabled=false;send.textContent='Book a Consultation'}
   });
 }
 </script>
