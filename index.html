@@ -97,11 +97,13 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .values{margin-top:32px;padding:32px}
 .values h2{margin-bottom:24px}
 .vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.vgrid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mvbox{margin-top:48px}
 .v{padding:0 24px;border-left:1px solid var(--line)}
 .v:first-child{padding-left:0;border-left:0}
 .v h3{margin-bottom:8px}
 .v p{color:var(--mut);font-size:15px}
-@media(max-width:860px){.about,.mv{grid-template-columns:minmax(0,1fr)}.vgrid{grid-template-columns:minmax(0,1fr)}.v{padding:20px 0 0;border-left:0;border-top:1px solid var(--line);margin-top:20px}.v:first-child{padding-top:0;border-top:0;margin-top:0}.values{padding:24px}}
+@media(max-width:860px){.about,.mv{grid-template-columns:minmax(0,1fr)}.vgrid,.vgrid.two{grid-template-columns:minmax(0,1fr)}.v{padding:20px 0 0;border-left:0;border-top:1px solid var(--line);margin-top:20px}.v:first-child{padding-top:0;border-top:0;margin-top:0}.values{padding:24px}}
 
 /* services */
 .alt{background:var(--gray)}
@@ -274,9 +276,13 @@ footer a{color:#fff}
         </div>
       </div>
     </div>
-    <div class="mv">
-      <div class="card"><h3>Our vision</h3><p>To honor God as the most trusted engineer-led builder, from family homes to high-rise buildings, where every Filipino builds with confidence, never with fear.</p></div>
-      <div class="card"><h3>Our mission</h3><p>We build every home as if it were our own: properly planned, built with quality materials, safe on site and clean at turnover. Honest from start to finish, with assurance every step of the way.</p></div>
+    <div class="values card mvbox">
+      <div class="label">Where we're headed</div>
+      <h2>Our vision and mission</h2>
+      <div class="vgrid two">
+        <div class="v"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Our vision</h3><p>To honor God as the most trusted engineer-led builder, from family homes to high-rise buildings, where every Filipino builds with confidence, never with fear.</p></div>
+        <div class="v"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Our mission</h3><p>We build every home as if it were our own: properly planned, built with quality materials, safe on site and clean at turnover. Honest from start to finish, with assurance every step of the way.</p></div>
+      </div>
     </div>
     <div class="values card">
       <div class="label">What guides us</div>
